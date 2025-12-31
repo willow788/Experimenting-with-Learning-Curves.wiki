@@ -323,7 +323,7 @@ If this project helped you learn about learning curves, consider:
 
 ## 💖 Final Words
 
-**Thank you for exploring this project! **
+**Thank you for exploring this project!**
 
 Special gratitude to **Andrew Ng** for making machine learning accessible to millions,  
 to **O'Reilly Media** for publishing outstanding technical books,  
